@@ -1,0 +1,63 @@
+version: 1
+
+# Converted from Zenodo record 15126548 (https://zenodo.org/records/15126548).
+project:
+  id: isp-galves-2025-rice-yield-cnn-gru
+  title: "A Hybrid Deep Learning Model CNN-GRU for Crop Yield Prediction Under Climate Impacts: A Case Study of Rice Yield Prediction in India"
+  doi: 10.5281/zenodo.15126548
+  date: 2025-04-02
+  authors:
+  - name:
+      given: "Vitor Luiz Victalino"
+      family: "Galves"
+    orcid: 0009-0001-1790-5880
+    affiliations:
+    - "Department of Biosystem Engineering, Federal Fluminense University, Niter\u00f3i, Brazil"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Tejaswini Machhindra"
+      family: "Pawase"
+    orcid: 0009-0008-6855-6765
+    affiliations:
+    - "Department of Earth Sciences, Tohoku University, Sendai, Japan"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Ligin"
+      family: "Joseph"
+    orcid: 0000-0001-6637-0475
+    affiliations:
+    - "School of Ocean and Earth Science, University of Southampton, Southampton, UK"
+    # roles: from the CRediT sheet
+  - name:
+      given: "C\u00e9saire N'Guessan"
+      family: "Kouadio"
+    orcid: 0009-0005-4020-7211
+    affiliations:
+    - "West African Science Service Center on Climate Change and Adapted Land Use, C\u00f4te d'Ivoire"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Nkongho Ayuketang"
+      family: "Arreyndip"
+    orcid: 0000-0002-5316-4063
+    affiliations:
+    - "Department of Environmental Sciences, University of Venice, Venice, Italy"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Crop prediction"
+  - "Climate Impacts"
+  - "Indian Summer Monsoon"
+  github: https://github.com/impact-scholars/galves-2025-rice-yield-cnn-gru
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://www.youtube.com/watch?v=1MG68k7zug8
+  - file: "ISP2025-RiceYieldPredictionModel-Code.zip"
+    title: Code
+  options:
+    youtube: https://www.youtube.com/watch?v=1MG68k7zug8
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
