@@ -1,61 +1,66 @@
 version: 1
 
-# Converted from Zenodo record 15126548 (https://zenodo.org/records/15126548).
+# Converted from Zenodo record 15126548 (https://zenodo.org/records/15126548): manuscript PDF,
+# supplementary PDF, public summary, CRediT sheet, figure and code.
 project:
   id: isp-galves-2025-rice-yield-cnn-gru
   title: "A Hybrid Deep Learning Model CNN-GRU for Crop Yield Prediction Under Climate Impacts: A Case Study of Rice Yield Prediction in India"
   doi: 10.5281/zenodo.15126548
   date: 2025-04-02
   authors:
-  - name:
-      given: "Vitor Luiz Victalino"
-      family: "Galves"
+  - name: Vitor Luiz Victalino Galves
     orcid: 0009-0001-1790-5880
     affiliations:
-    - "Department of Biosystem Engineering, Federal Fluminense University, Niter\u00f3i, Brazil"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Tejaswini Machhindra"
-      family: "Pawase"
+    - Climate System Monitoring and Modeling Laboratory (LAMMOC) and Department of Biosystem Engineering Graduate Program, Federal Fluminense University, Niterói, Brazil
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Tejaswini Machhindra Pawase
     orcid: 0009-0008-6855-6765
     affiliations:
-    - "Department of Earth Sciences, Tohoku University, Sendai, Japan"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Ligin"
-      family: "Joseph"
+    - Carbonate Sedimentology and Geochemistry Group, Division of Geoenvironmental Science, Earth Science Department, Graduate School of Science, Tohoku University, Sendai, Japan
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Ligin Joseph
     orcid: 0000-0001-6637-0475
     affiliations:
-    - "School of Ocean and Earth Science, University of Southampton, Southampton, UK"
-    # roles: from the CRediT sheet
-  - name:
-      given: "C\u00e9saire N'Guessan"
-      family: "Kouadio"
+    - School of Ocean and Earth Science, University of Southampton, Southampton, UK
+    roles: [Conceptualization, Formal analysis, Investigation, Validation, Visualization, Writing - review & editing]
+  - name: Césaire N'Guessan Kouadio
     orcid: 0009-0005-4020-7211
     affiliations:
-    - "West African Science Service Center on Climate Change and Adapted Land Use, C\u00f4te d'Ivoire"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Nkongho Ayuketang"
-      family: "Arreyndip"
+    - WASCAL (West African Science Service Center on Climate Change and Adapted Land Use), Côte d'Ivoire
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Nkongho Ayuketang Arreyndip
     orcid: 0000-0002-5316-4063
+    email: ayuketang@aims-cameroon.org
+    corresponding: true
     affiliations:
-    - "Department of Environmental Sciences, University of Venice, Venice, Italy"
-    # roles: from the CRediT sheet
+    - Department of Environmental Sciences, Informatics, and Statistics, Ca' Foscari University of Venice, Via Torino 155, Mestre, 30172 Venice, Italy
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
   keywords:
-  - "Crop prediction"
-  - "Climate Impacts"
-  - "Indian Summer Monsoon"
+  - Crop prediction
+  - Climate impacts
+  - Artificial Intelligence
+  - Indian Summer Monsoon
   github: https://github.com/impact-scholars/galves-2025-rice-yield-cnn-gru
   bibliography:
   - bib.bib
   toc:
   - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
   downloads:
   - title: Seminar Presentation
     url: https://www.youtube.com/watch?v=1MG68k7zug8
-  - file: "ISP2025-RiceYieldPredictionModel-Code.zip"
+  - file: ISP2025-RiceYieldPredictionModel-Code.zip
     title: Code
+  - file: ISP2025-RiceYieldPredictionModel-PublicSummary.pdf
+    title: Summary for the general public (English, Marathi, French)
   options:
     youtube: https://www.youtube.com/watch?v=1MG68k7zug8
     oaktree-sapling:
