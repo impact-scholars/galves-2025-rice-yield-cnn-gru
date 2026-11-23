@@ -66,19 +66,13 @@ The correlation and regression analysis (see figures [S2](#fig-s2), [S3](#fig-s3
 
 ## Section 3: Spatial climatic variables under different SSP scenarios
 
-::::{figure}
+:::{figure} figures/figure-s4.png
 :label: fig-s4
-
-```{image} figures/figure-s4-a-d.png
-:alt: Time series of surface temperature (A), precipitation rate (B), relative humidity (C) and soil moisture (D), historical and under SSP 4.5 and SSP 8.5.
-```
-
-```{image} figures/figure-s4-e-f.png
-:alt: Time series of the Niño 3.4 index (E) and the Dipole Mode Index (F), historical and under SSP 4.5 and SSP 8.5.
-```
+:alt: Time series, historical and under SSP 4.5 and SSP 8.5, of surface temperature (A), precipitation rate (B), relative humidity (C), soil moisture (D), the Niño 3.4 index (E) and the Dipole Mode Index (F).
+:width: 90%
 
 (A-D) represent the spatial climatic variables over the Indian subcontinent. Figures E and F represent the ocean input variables.
-::::
+:::
 
 [](#fig-s4) (A to F) showcases the change in the variables in terms of Shared Socioeconomic Pathways (SSP). Excluding Figure F, all others showcase an expected pattern as SSP 585 is a more extreme scenario regarding carbon emissions than SSP 245. Figure F shows that a surprisingly intense variation is DMI under the SSP 245 scenario than the SSP 585. Figure D highlights the absence of soil moisture data for the SSP 245 scenario.
 
