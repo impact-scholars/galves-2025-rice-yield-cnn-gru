@@ -9,6 +9,10 @@ acknowledgements: |
   We would like to express our gratitude towards the Climatematch Academy for the opportunity to conduct this study, as well as for the invaluable support offered by the staff throughout the development of this micropublication. We also deeply honour the efforts put in by Yunqing Han over the first couple of months. Their perspective was invaluable for the progress of the project.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126548>.
+:::
+
 # Introduction
 
 In 2020, India was the second-largest rice producer, accounting for 24% of the world's rice production [@faostat2022]. The agricultural sector employs more than 40% of the population in two prominent growing seasons (Rabi and Kharif). Moreover, it is inherently sensitive to climate change. {cite:t}`wheeler2000` predict a steep decrease in crop productivity when atmospheric temperatures exceed critical physiological thresholds of crops, with {cite:t}`knox2012` suggesting a severe impact on India due to greater crop losses and less availability of food per capita. {cite:t}`cooper2019` suggest that changing precipitation may lead to more hunger and stunting in child development. Higher temperatures correlate to low-calorie availability, childhood malnutrition, and higher food prices [@ringler2010], demanding the investigation of climate drivers influencing the region. Past studies indicate a negative correlation between Niño 3.4 Sea Surface Temperature Anomaly (SSTA) and the Indian Summer Monsoon Rainfall (ISMR), with El Niño causing lower than average rainfall and La Niña generally resulting in excess rainfall in the Indian Subcontinent [@goswami2023]. Notably, out of 13 drought years in India since 1950, 11 coincide with El Niño years, although not all El Niño events result in droughts, as seen in 2006 and 1997-98. The relationship has weakened over time.
